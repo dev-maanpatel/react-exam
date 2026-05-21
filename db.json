@@ -1,0 +1,10 @@
+{
+  "rooms": [
+    {"id":1,"name":"Royal Deluxe","type":"Deluxe","price":3000,"available":true,"feature":"Wifi"},
+    {"id":2,"name":"Sea View Suite","type":"Suite","price":5000,"available":true,"feature":"Pool"},
+    {"id":3,"name":"Premium Deluxe","type":"Deluxe","price":3500,"available":false,"feature":"Breakfast"}
+  ],
+  "reservations": [
+    {"id":1,"guest":"Maan Patel","roomId":"Royal Deluxe","checkIn":"2026-05-22","checkOut":"2026-05-24"}
+  ]
+}
